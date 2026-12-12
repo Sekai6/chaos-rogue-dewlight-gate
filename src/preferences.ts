@@ -1,0 +1,55 @@
+export interface Preferences {
+  muted: boolean;
+  volume: number;
+  bgmVolume: number;
+  reduced: boolean;
+  guide: boolean;
+  shake: boolean;
+  contrast: boolean;
+  telemetry: boolean;
+  ghostMode: "top" | "self" | "off";
+  astralPresence: boolean;
+}
+export const defaultPreferences = (): Preferences => ({
+  muted: false,
+  volume: 0.35,
+  bgmVolume: 0.55,
+  reduced: false,
+  guide: true,
+  shake: true,
+  contrast: false,
+  telemetry: true,
+  ghostMode: "top",
+  astralPresence: true,
+});
+export function parsePreferences(raw: string | null): Preferences {
+  const defaults = defaultPreferences();
+  try {
+    const value = JSON.parse(raw ?? "null");
+    if (!value || typeof value !== "object") return defaults;
+    for (const key of [
+      "muted",
+      "reduced",
+      "guide",
+      "shake",
+      "contrast",
+      "telemetry",
+      "astralPresence",
+    ] as const)
+      if (typeof value[key] === "boolean") defaults[key] = value[key];
+    if (typeof value.volume === "number" && Number.isFinite(value.volume))
+      defaults.volume = Math.max(0, Math.min(1, value.volume));
+    if (typeof value.bgmVolume === "number" && Number.isFinite(value.bgmVolume))
+      defaults.bgmVolume = Math.max(0, Math.min(1, value.bgmVolume));
+    if (
+      value.ghostMode === "top" ||
+      value.ghostMode === "self" ||
+      value.ghostMode === "off"
+    ) {
+      defaults.ghostMode = value.ghostMode;
+    }
+    return defaults;
+  } catch {
+    return defaults;
+  }
+}

@@ -1,0 +1,37 @@
+# NOTICE & Third-Party License Attribution
+
+## Derivative Project License (CHAOS Edition)
+
+This repository (**CHAOS Rogue Dewlight Gate / 晨露之门：CHAOS 策划发大病版**) is an unofficial, noncommercial parody & comedy derivative work created by **Sekai6 / Kisara-Lab**, and is licensed as a whole under the **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`). See [`LICENSE`](LICENSE) for full terms.
+
+Required Notice: Copyright (c) 2026 Sekai6 / Kisara-Lab (https://github.com/Sekai6/chaos-rogue-dewlight-gate)
+
+---
+
+## Upstream Original Work Attribution
+
+This project is forked from and builds upon **Rogue Dewlight Gate (《晨露之门》)** (<https://github.com/Kisara-Lab/rogue-dewlight-gate>), whose upstream codebase is licensed under the **MIT License**:
+
+```text
+MIT License
+
+Copyright (c) 2026 Dewlight contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

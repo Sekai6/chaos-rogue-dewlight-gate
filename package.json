@@ -1,0 +1,30 @@
+{
+  "name": "chaos-rogue-dewlight-gate",
+  "version": "1.3.0-chaos.1",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && npm run build -w packages/action-a && npm run build -w packages/action-skill && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --conditions=source --experimental-strip-types --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "format:check": "prettier --check src packages e2e tests playwright.config.ts"
+  },
+  "dependencies": {
+    "@dewlight/action-a": "*",
+    "@dewlight/action-skill": "*",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@webgpu/types": "^0.1.74",
+    "prettier": "^3.9.10",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
